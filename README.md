@@ -1,2 +1,1 @@
-# Secure-delegated-access
-Secure file sharing and delegate access control using Java and Oracle SQL
+$env:DB_URL="jdbc:oracle:thin:@localhost:1521:ORCL"
